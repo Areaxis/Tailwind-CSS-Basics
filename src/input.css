@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer components {
+    .message-btn {
+        @apply text-green-800 m-3 border border-black rounded-lg cursor-pointer hover:bg-blue-400 focus:outline-dashed active:bg-purple-300;
+    }
+} 
